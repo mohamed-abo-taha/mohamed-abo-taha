@@ -18,4 +18,4 @@ Mostly Python: PyTorch, TensorFlow/Keras, scikit-learn, FastAPI, LangChain/LangG
 
 ## Reach me
 
-mohamedhassan15and17@gmail.com · [LinkedIn](https://www.linkedin.com/in/mohamed-abo-taha-6a730a214/)
+engmohamedtaha112000@gmail.com · [LinkedIn](https://www.linkedin.com/in/mohamed-abo-taha-6a730a214/)
